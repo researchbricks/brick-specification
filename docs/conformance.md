@@ -29,6 +29,10 @@ A future conformance model should distinguish package validity, importer behavio
 | [#10](https://github.com/researchbricks/brick-specification/issues/10) | Minimum metadata and card granularity |
 | [#11](https://github.com/researchbricks/brick-specification/issues/11) | RDF extraction formats and parser behavior |
 | [#12](https://github.com/researchbricks/brick-specification/issues/12) | Full review and conformance fixtures |
+| [#13](https://github.com/researchbricks/brick-specification/issues/13) | Landscape of tool/workflow description formats and interoperability adapters |
+| [#14](https://github.com/researchbricks/brick-specification/issues/14) | Landscape of scientific metadata, methodology, evidence and crosswalks |
+
+Issues #13 and #14 contain initial source-based landscape surveys. Evaluate real artifacts, existing mappings and adapters before adopting additional formats or defining new terms. These surveys are non-normative; CWL and the current RDF approach remain the working baseline.
 
 ## Illustrative fixtures
 
