@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<./> a schema:CreativeWork ;
+    schema:name "Card sorting" ;
+    schema:description "Explore how participants group and label information items." ;
+    dcterms:subject "Information architecture" ;
+    schema:about "Mental models and information categorization" .

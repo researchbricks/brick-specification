@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<../skills/text-helper/SKILL.md> schema:description
+    "Guidance for capitalization normalization while preserving original research data." ;
+    schema:mentions <../tools/uppercase.cwl> .
+
+<../tools/uppercase.cwl> schema:description
+    "A deterministic capitalization transformation; not a semantic comparison or a validated research method." .
